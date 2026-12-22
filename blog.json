@@ -1,0 +1,73 @@
+{
+  "app": "relog",
+  "repo": "myind-ai/relog-blog",
+  "origin": "https://myind-ai.github.io",
+  "base": "/relog-blog/",
+  "hub": "/relog-blog/",
+  "name": "Relog",
+  "title": "Habits and reminders that hold up",
+  "description": "Practical guides to reminders, routines and habits for real days.",
+  "job": "Reminders that ask for a photo",
+  "text": "When a reminder is due, one tap opens the camera. The task closes when you take the picture, so your record shows what really happened.",
+  "site": "https://relog.myind.ai",
+  "store": "https://apps.apple.com/app/id6805074482",
+  "get": [
+    "Get the app",
+    "https://apps.apple.com/app/id6805074482"
+  ],
+  "getLong": "Get it on the App Store",
+  "nav": [
+    [
+      "Articles",
+      "/relog-blog/"
+    ],
+    [
+      "About the app",
+      "https://relog.myind.ai"
+    ],
+    [
+      "Source on GitHub",
+      "https://github.com/myind-ai/relog-blog"
+    ]
+  ],
+  "legal": [
+    [
+      "Privacy",
+      "https://relog.myind.ai/privacy"
+    ],
+    [
+      "Terms",
+      "https://relog.myind.ai/terms"
+    ]
+  ],
+  "bg": "#fff",
+  "hard": false,
+  "empty": "The first ones are being written.",
+  "family": [
+    [
+      "Find and look after the files on your phone (Myind)",
+      "https://myind-ai.github.io/myind-blog/"
+    ],
+    [
+      "Manga, manhwa and manhua, explained (Drishan)",
+      "https://myind-ai.github.io/drishan-blog/"
+    ],
+    [
+      "Speaking practice you can do alone (Unmute)",
+      "https://myind-ai.github.io/unmute-blog/"
+    ],
+    [
+      "Resumes and interviews, step by step (Kaabil AI)",
+      "https://myind-ai.github.io/kaabil-blog/"
+    ],
+    [
+      "Find customers by being useful (OpenReply)",
+      "https://myind-ai.github.io/openreply-blog/"
+    ],
+    [
+      "Alternate history and shared stories (WhatIf)",
+      "https://myind-ai.github.io/whatif-blog/"
+    ]
+  ],
+  "indexnow": "e265ca1de436da41a2861b9baf73b460"
+}
