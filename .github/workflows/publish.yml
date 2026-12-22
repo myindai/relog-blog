@@ -3,6 +3,7 @@ on:
   push: { branches: [main] }
   workflow_dispatch:
   schedule:
+    - cron: '*/5 * * * *' # short test of the timer
     - cron: '29 3 * * *' # every morning in India; publishes only when an article's day has come
 permissions: { contents: read, pages: write, id-token: write, actions: write }
 concurrency: { group: pages, cancel-in-progress: false }
