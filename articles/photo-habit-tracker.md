@@ -3,7 +3,7 @@ title: "Photo Habit Tracker: How Photo Proof Works"
 meta_title: "Photo Habit Tracker: How Photo Proof Works"
 description: "A habit tracker photo replaces the tick with a picture. See what it can prove, what it can't, which habits suit it and how to set one up."
 keyword: "habit tracker photo"
-date: "2027-01-19"
+date: "2026-12-23"
 checked: true
 ---
 

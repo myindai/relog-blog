@@ -3,7 +3,7 @@ title: "A Drink Water Reminder You Will Not Swipe Away"
 meta_title: "A Drink Water Reminder You Will Not Swipe Away"
 description: "Hourly water alerts fade into noise. Set up a drink water reminder around moments you already have, with a bottle in reach and fewer pings."
 keyword: "drink water reminder"
-date: "2026-12-29"
+date: "2026-12-23"
 checked: true
 ---
 

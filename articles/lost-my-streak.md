@@ -3,7 +3,7 @@ title: "Lost Your Streak? How to Restart Without Quitting"
 meta_title: "Lost Your Streak? How to Restart Without Quitting"
 description: "A broken streak feels like starting from zero. It isn't. Get your motivation back with a small restart today and a better number to track."
 keyword: "lost streak motivation"
-date: "2027-01-09"
+date: "2026-12-23"
 checked: true
 ---
 
